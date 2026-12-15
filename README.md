@@ -1,9 +1,9 @@
 <img src="./assets/v-klar-developer.png" alt="v.klar | Software Developer" width="100%">
 
-I build desktop tools for Windows, mostly in **Rust** and **C++**. I use **Python** and **PowerShell** to automate tasks I keep doing by hand.
+I develop native Windows applications and implement binary network protocols in **C++** and **Rust**.
 
-### Recent work
+### Selected work
 
-**Game inventory editor**<br>I built a visual editor that reads inventory data from a SQL database and recreates the game's eight-column grid. It shows every slot an item occupies, so I can spot overlaps at a glance.
+**Protocol compatibility**<br>To validate a Rust port of a C++ packet codec, I compared the output of both implementations byte for byte across 7,000 test packets.
 
-**Porting C++ to Rust**<br>I'm rewriting a packet handler in Rust. To catch subtle differences, I feed the same packets to the original C++ code and the Rust version, then compare the results byte for byte.
+**Windows inventory editor**<br>I built a desktop application that maps binary records from a SQL database to an editable inventory grid. It writes changes back in the original format, preserving compatibility with the existing client.
