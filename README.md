@@ -1,32 +1,14 @@
-<div align="center">
-  <img src="./assets/header.svg" alt="v.klar — tecnologia e criatividade" width="100%" />
-</div>
+# Hey, I'm v.klar
 
-## Sobre mim
+I like figuring out how things work. Lately, that's meant writing automation scripts, setting up servers, and digging through game server code.
 
-Sou v.klar. Gosto de explorar tecnologia, construir ferramentas e transformar ideias em projetos. Meus interesses passam por programação, automação, infraestrutura e produção criativa.
+### What I've been working on
 
-## Áreas de interesse
+- **Automation** — Python and PowerShell scripts for Windows, including video processing.
+- **Servers** — setting up Linux VPS environments, working over SSH, and running Discord integrations.
+- **Game servers** — tracing bugs across C++ game and data services.
+- **Music & video** — making music, creating artwork, and editing lyric videos.
 
-- **Desenvolvimento** — scripts, aplicações e integrações.
-- **Automação** — tarefas repetitivas e ferramentas para o dia a dia.
-- **Infraestrutura** — Linux, servidores, acesso remoto e serviços em nuvem.
-- **Games** — manutenção e investigação de sistemas de servidores de jogos.
-- **Criação digital** — música, identidade visual e edição de vídeo.
+### Tools I use
 
-## Tecnologias e ferramentas
-
-`Python` · `JavaScript` · `PowerShell` · `C++` · `SQL` · `Git` · `Linux` · `SSH`
-
-## No que venho trabalhando
-
-- Scripts de automação e utilitários para Windows.
-- Integrações e serviços para comunidades no Discord.
-- Configuração e manutenção de ambientes de servidor.
-- Produção de materiais visuais e lyric videos.
-
----
-
-<div align="center">
-  <sub>Perfil em construção · Aprendendo e criando a cada projeto.</sub>
-</div>
+Python · JavaScript · PowerShell · C++ · SQL · Git · Linux
