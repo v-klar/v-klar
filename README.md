@@ -1,18 +1,9 @@
-<div align="center">
-  <img src="./assets/header.svg" alt="v.klar — technology and creative work" width="100%" />
-</div>
+<img src="./assets/v-klar-developer.png" alt="v.klar | Software Developer" width="100%">
 
-# Hey, I'm v.klar
+I build desktop tools for Windows, mostly in **Rust** and **C++**. I use **Python** and **PowerShell** to automate tasks I keep doing by hand.
 
-I like figuring out how things work. Lately, that's meant writing automation scripts, setting up servers, and digging through game server code.
+### Recent work
 
-### What I've been working on
+**Game inventory editor**<br>I built a visual editor that reads inventory data from a SQL database and recreates the game's eight-column grid. It shows every slot an item occupies, so I can spot overlaps at a glance.
 
-- **Automation** — Python and PowerShell scripts for Windows, including video processing.
-- **Servers** — setting up Linux VPS environments, working over SSH, and running Discord integrations.
-- **Game servers** — tracing bugs across C++ game and data services.
-- **Music & video** — making music, creating artwork, and editing lyric videos.
-
-### Tools I use
-
-Python · JavaScript · PowerShell · C++ · SQL · Git · Linux
+**Porting C++ to Rust**<br>I'm rewriting a packet handler in Rust. To catch subtle differences, I feed the same packets to the original C++ code and the Rust version, then compare the results byte for byte.
