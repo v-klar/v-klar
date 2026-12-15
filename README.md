@@ -1,3 +1,7 @@
+<div align="center">
+  <img src="./assets/header.svg" alt="v.klar — technology and creative work" width="100%" />
+</div>
+
 # Hey, I'm v.klar
 
 I like figuring out how things work. Lately, that's meant writing automation scripts, setting up servers, and digging through game server code.
